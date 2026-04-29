@@ -4,7 +4,7 @@ let numberOfRequestsForUser = {};
 // Reset the counts for all users every 1 second
 setInterval(() => {
     numberOfRequestsForUser = {};
-}, 100000);
+}, 1000);
 
 function rateLimitMiddleware(req, res, next) {
   const userId = req.header("user-id");
